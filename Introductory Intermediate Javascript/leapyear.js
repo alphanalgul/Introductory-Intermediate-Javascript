@@ -1,0 +1,21 @@
+function isLeap(year){
+
+    if(year % 4 === 0)
+    {
+        if(year % 100 === 0 && year % 400 !== 0)
+        {
+          alert(year + " is not a leap year");
+        }
+        else
+        {
+          alert(year + " is  a leap year");
+        }
+    }
+    else
+    {
+        alert(year + " is not a leap year");
+    }
+}
+
+var y= prompt("Enter a year:");
+isLeap(y);
